@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        .head1 {
+            color:blueviolet;
+            font-size: 50px;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        #head2{
+            color:greenyellow;
+        }
+        
+        .container {
+            display :flex;
+            flex-direction: row;
+            justify-content:space-around;
+        }
+        a {
+            text-decoration: none;
+            width:70px;
+            height:30px;
+            background-color: dodgerblue;
+            color: white;
+        }
+        a:hover{
+            background-color: darkorchid;
+        }
+       img {
+        width: 300px;
+        height:300px;
+       }
+       
+       
+        .container2{
+            display:flex;
+            width: 300px;
+            height:300px;
+            justify-content:space-between ;
+            border: 2px solid black;
+        }
+        .box {
+            border :2px solid blue;
+            width: 90px;
+            height:90px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>ABC college</h1>
+    </div>
+    <nav class="container">
+        <a href="">About us</a>
+        <a href="">Images</a>
+        <a href=""> contact </a>
+    </nav>
+    <div class="container2">
+        <div class="box">box1</div>
+        <div class="box">box2</div>
+        <div class="box">box3</div>
+    </div>
+    <img src="image1.jpg" alt="">
+    <img src="image2.webp" alt="">
+    <img src="image3.webp" alt="">
+    <h1 class="head1">Welcome to my college</h1>
+    <h1 id="head2">About our college</h1>
+    <h1 class="head1"> Highlights</h1>
+</body>
+</html>
